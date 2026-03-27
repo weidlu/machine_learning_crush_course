@@ -1,0 +1,9 @@
+.venv/
+_build/
+.myst/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# MyST build outputs
+_build

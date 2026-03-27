@@ -1,0 +1,21 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: c0a34eb8-1877-4a06-a264-988b7c6bc0fb
+  title: Machine Learning Crush Course
+  description: A local, notebook-first Jupyter Book for ML course exercises.
+  # keywords: []
+  # authors: []
+  # github:
+  # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
+  toc:
+    - file: notebooks/index.md
+    - title: Chapters
+      children:
+        - file: notebooks/linear_regression_taxi.ipynb
+    
+site:
+  template: book-theme
+  # options:
+  #   favicon: favicon.ico
+  #   logo: site_logo.png
